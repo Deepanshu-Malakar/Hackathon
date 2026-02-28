@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+catboost
+joblib
+plotly
+geopy
+requests
+folium
+streamlit-folium
+streamlit-js-eval
